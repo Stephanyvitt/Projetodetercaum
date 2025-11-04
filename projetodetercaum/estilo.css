@@ -1,0 +1,120 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Cabeçalho */
+.topo {
+    background-color: #ffb6c1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo span {
+    color: #fff;
+}
+
+/* Menu */
+.menu {
+    background-color: #ffe4ec;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #444;
+    background-color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.menu a:hover {
+    background-color: #ffb6c1;
+    color: white;
+}
+
+/* Conteúdo principal */
+.conteudo {
+    padding: 30px;
+    min-height: 60vh;
+    background-color: #fff8fb;
+    text-align: center;
+}
+
+.conteudo h2 {
+    color: #ff7aa8;
+    margin-bottom: 15px;
+}
+
+.conteudo h4 {
+    color:#000000;
+    margin-bottom: 15px;
+}
+.conteudo p {
+    color:#ff7aa8;
+    margin-bottom: 20px;
+}
+
+/* Formulários */
+form {
+    background: white;
+    display: inline-block;
+    text-align: left;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+form label {
+    font-weight: bold;
+    color: #555;
+}
+
+form input, form select, form button {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+form button, form input[type="submit"] {
+    background-color: #ffb6c1;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+form button:hover, form input[type="submit"]:hover {
+    background-color: #ff7aa8;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #ffb6c1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}
